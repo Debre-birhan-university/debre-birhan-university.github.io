@@ -10,7 +10,7 @@ The platform is intended to bring together academic learning and practical softw
 
 ## Platform
 
-**Website:** https://esti-tech.github.io/mobile_app_dev/
+**Website:** https://debre-birhan-university.github.io/
 
 ## What We Host
 
@@ -46,15 +46,6 @@ Selected projects may document their development processes openly, showing how i
 
 These records can include decisions, challenges, implementation experiences, evaluation results, and lessons learned.
 
-## Featured Project: Missy
-
-**Missy — An Open Product-Building Journey**
-
-Missy is a personal project exploring how technology can help people remember to call, reconnect with, and maintain meaningful relationships.
-
-Its development journey will be documented through an iterative software engineering process, from understanding the problem and defining requirements to implementation, evaluation, and continuous improvement.
-
-Missy is one of the projects hosted on this platform, not the purpose or limit of the entire repository.
 
 ## Development Philosophy
 
@@ -67,16 +58,7 @@ The platform promotes:
 - **Collaboration:** Creating opportunities for students, instructors, and developers to contribute.
 - **Knowledge sharing:** Making educational and technical resources accessible.
 
-## Technology
 
-The platform is built using:
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-The architecture is designed to accommodate multiple independent projects and educational resource collections.
 
 ## Repository Scope
 
