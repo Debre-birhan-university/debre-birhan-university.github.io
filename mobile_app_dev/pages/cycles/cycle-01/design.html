@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Design - Cycle 01 | missy.</title>
+    <meta name="description" content="Cycle 01 Stage 4: UI/UX, Android architecture area, database model, component mapping, and technical decisions for Missy 0.1.">
+    <link rel="icon" type="image/svg+xml" href="../../../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+    <link rel="stylesheet" href="../../../assets/css/components.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="../../../index.html" class="logo">missy<span class="logo-dot">.</span></a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">
+                Menu
+            </button>
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-links">
+                    <li><a href="../../mission.html">Mission</a></li>
+                    <li><a href="../../journey.html">Journey</a></li>
+                    <li><a href="../../development.html" aria-current="page">Development</a></li>
+                    <li><a href="../../progress.html">Progress</a></li>
+                    <li><a href="../../participate.html">Participate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="../../../index.html">Home</a></li>
+                <li><a href="../../development.html">Development</a></li>
+                <li><a href="overview.html">Cycle 01</a></li>
+                <li aria-current="page">4. System Design</li>
+            </ol>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <div class="badge-row">
+                    <span class="status-badge status-proposed">Proposed Design Decisions</span>
+                    <span class="status-badge status-planned">Diagrams Pending Owner</span>
+                </div>
+                <p class="eyebrow">CYCLE 01 · STAGE 04</p>
+                <h1>System Design</h1>
+                <p class="lead">
+                    UI/UX, application architecture, database model, Android component selection, and
+                    key technical decisions for Missy 0.1 - Daily Calling Reminder.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-surface">
+            <div class="container">
+                <nav class="cycle-subnav" aria-label="Cycle 01 Stages">
+                    <div class="cycle-subnav-title">Cycle 01 Engineering Chapters</div>
+                    <ul class="cycle-subnav-links">
+                        <li><a href="overview.html">Overview</a></li>
+                        <li><a href="problem-understanding.html">1. Problem Understanding</a></li>
+                        <li><a href="requirements.html">2. Requirements</a></li>
+                        <li><a href="analysis.html">3. Analysis</a></li>
+                        <li><a href="design.html" aria-current="page">4. System Design</a></li>
+                        <li><a href="implementation.html">5. Implementation (10 Chapters)</a></li>
+                        <li><a href="evaluation.html">6. Testing &amp; Evaluation</a></li>
+                    </ul>
+                </nav>
+
+                <div class="callout callout-educational">
+                    <p class="callout-title">Educational Context · Intentional Component Selection</p>
+                    <p>
+                        Good Android engineering chooses components for concrete architectural reasons-and
+                        just as importantly, explains when a component (such as a <code>Service</code>)
+                        should <em>not</em> be added simply to demonstrate an API.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container-narrow prose">
+                <h2>1. UI/UX Design</h2>
+                <p>
+                    The Cycle 01 user interface centers on two minimal surfaces: managing the local list
+                    of saved people (add, view, remove) and receiving a calm daily notification suggesting
+                    one person to call.
+                </p>
+
+                <h3>Illustrative Notification Concept</h3>
+                <div class="notification-mockup" aria-label="Conceptual daily reminder notification design">
+                    <div class="notification-header">
+                        <span class="notification-app">missy. - Daily reminder</span>
+                        <span>9:00 AM</span>
+                    </div>
+                    <div class="notification-title">Someone worth calling today</div>
+                    <p class="notification-body">
+                        "You haven't called Abebe in a while. Why not give him a call today?"
+                    </p>
+                    <div class="notification-actions">
+                        <span class="notification-action-pill">Call</span>
+                        <span class="notification-action-pill">Later</span>
+                    </div>
+                    <p class="notification-disclaimer">
+                        This is a conceptual design, not an implemented feature.
+                    </p>
+                </div>
+
+                <div class="placeholder-box">
+                    <strong>Screen Wireframes &amp; Navigation Flows</strong>
+                    [The project owner will add UI/UX wireframes and Android Studio layout designs here.]
+                </div>
+
+                <h2>2. Application Architecture</h2>
+                <div class="placeholder-box">
+                    <strong>Initial Android Architecture (Owner Section)</strong>
+                    [The project owner will add the initial Android architecture diagram and package structure here.]
+                </div>
+
+                <h3>Android Concept Documentation Areas Covered in Missy 0.1</h3>
+                <p>
+                    The Cycle 01 documentation and <a href="implementation.html" class="text-link">Implementation chapters</a>
+                    provide dedicated areas for the following Android concepts:
+                </p>
+                <ul>
+                    <li>Activities and Intents</li>
+                    <li>RecyclerView</li>
+                    <li>Room and SQLite</li>
+                    <li>Entity, DAO and Repository</li>
+                    <li>WorkManager and Worker</li>
+                    <li>Notification channels</li>
+                    <li>Notification permissions</li>
+                    <li>PendingIntent</li>
+                    <li>BroadcastReceiver</li>
+                    <li>Service and Foreground Service concepts (taught conceptually; not used in the daily reminder workflow)</li>
+                    <li>Runtime permissions</li>
+                    <li>Application lifecycle and process management</li>
+                    <li>Android background execution restrictions</li>
+                </ul>
+
+                <h2>3. Database Model (Room / SQLite)</h2>
+                <p>
+                    Saved people (names and phone numbers) are planned to persist locally on the device
+                    using Room over SQLite, structured cleanly via Entity, DAO, and Repository layers
+                    with no cloud synchronization in version 0.1.
+                </p>
+                <div class="placeholder-box">
+                    <strong>Room Schema, Entity &amp; DAO Definitions</strong>
+                    [The project owner will add the exact Entity fields, primary key design, DAO queries, and Repository contract here.]
+                </div>
+
+                <h2>4. Android Component Selection</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Android Concept</th>
+                                <th scope="col">Application in Missy 0.1</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Activities and Intents</td>
+                                <td>Add people, navigate between screens, and open the system phone dialer.</td>
+                            </tr>
+                            <tr>
+                                <td>RecyclerView</td>
+                                <td>Display the saved list of people efficiently.</td>
+                            </tr>
+                            <tr>
+                                <td>Room / SQLite</td>
+                                <td>Store saved names and phone numbers locally on the device.</td>
+                            </tr>
+                            <tr>
+                                <td>WorkManager</td>
+                                <td>Schedule daily background selection reliably across app restarts.</td>
+                            </tr>
+                            <tr>
+                                <td>Worker</td>
+                                <td>Retrieve saved people and select one person for the day's reminder.</td>
+                            </tr>
+                            <tr>
+                                <td>Notifications</td>
+                                <td>Display the daily suggestion ("Someone worth calling today").</td>
+                            </tr>
+                            <tr>
+                                <td>PendingIntent</td>
+                                <td>Handle notification taps and action buttons safely across process boundaries.</td>
+                            </tr>
+                            <tr>
+                                <td>BroadcastReceiver</td>
+                                <td>Handle appropriate broadcast events and notification action intents.</td>
+                            </tr>
+                            <tr>
+                                <td>Services</td>
+                                <td>Understand ongoing background operations and Android background restrictions-without adding an unnecessary Service to Missy 0.1.</td>
+                            </tr>
+                            <tr>
+                                <td>Runtime permissions</td>
+                                <td>Request notification permission on Android 13 / API 33+ and handle denial gracefully.</td>
+                            </tr>
+                            <tr>
+                                <td>Application lifecycle</td>
+                                <td>Understand process termination and restart behavior while persisted data and scheduled work survive.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>5. Key Technical Decisions</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Area</th>
+                                <th scope="col">Decision</th>
+                                <th scope="col">Engineering Rationale &amp; Constraint</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Calling</td>
+                                <td>Use <code>ACTION_DIAL</code> to open the phone dialer.</td>
+                                <td>Do not request direct-call permission (<code>CALL_PHONE</code>) for this workflow; the user must always make the explicit decision to call.</td>
+                            </tr>
+                            <tr>
+                                <td>Background Work</td>
+                                <td>Use <code>WorkManager</code> for deferrable persistent background work.</td>
+                                <td>Survives app closure and device restarts while respecting Android background restrictions. A 24-hour periodic interval does <strong>not</strong> guarantee execution at precisely 9:00 AM.</td>
+                            </tr>
+                            <tr>
+                                <td>Notifications</td>
+                                <td>Configure notification channels and runtime notification permission.</td>
+                                <td>Android 8.0 (API 26)+ requires notification channels; Android 13 (API 33)+ requires runtime notification permission for ordinary notifications.</td>
+                            </tr>
+                            <tr>
+                                <td>Services</td>
+                                <td>Do <strong>not</strong> add a <code>Service</code> to the daily reminder workflow.</td>
+                                <td>A Service is unnecessary for short, deferrable daily work; explain Service and Foreground Service concepts clearly without over-engineering Missy 0.1.</td>
+                            </tr>
+                            <tr>
+                                <td>Selection Algorithm</td>
+                                <td>Begin with simple random selection.</td>
+                                <td>Do not pretend the app knows when a user actually called someone. A <em>suggestion timestamp</em> and an <em>actual call timestamp</em> are distinct data.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="page-pager">
+                    <a href="analysis.html" class="pager-link">
+                        <span class="pager-dir">Stage 03</span>
+                        <span class="pager-title">System Analysis</span>
+                    </a>
+                    <a href="implementation.html" class="pager-link pager-link-next">
+                        <span class="pager-dir">Stage 05</span>
+                        <span class="pager-title">Implementation (10 Chapters)</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">missy<span class="logo-dot">.</span></div>
+                    <p>
+                        An open software engineering journey and educational case study documenting
+                        the evolution of Missy by 🫪.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Sections</h2>
+                    <ul class="footer-links">
+                        <li><a href="../../mission.html">Mission</a></li>
+                        <li><a href="../../journey.html">Journey</a></li>
+                        <li><a href="../../development.html">Development</a></li>
+                        <li><a href="../../progress.html">Progress</a></li>
+                        <li><a href="../../participate.html">Participate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Cycles &amp; Source</h2>
+                    <ul class="footer-links">
+                        <li><a href="overview.html">Cycle 01 - Independent</a></li>
+                        <li><a href="../cycle-02/overview.html">Cycle 02 - External Discovery</a></li>
+                        <li><a href="../cycle-03/overview.html">Cycle 03 - Improvement</a></li>
+                        <li><a href="https://github.com/esti-tech" target="_blank" rel="noopener noreferrer">GitHub (@esti-tech)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>Missy - Documentation kept distinct from application source code.</span>
+<span>Created using Gemini 4 Hydrogen.</span>
+                                <span>Owner: 🫪</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../../assets/js/main.js"></script>
+</body>
+</html>

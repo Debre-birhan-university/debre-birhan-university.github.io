@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress - Missy Development History | missy.</title>
+    <meta name="description" content="Missy Development History: a transparent record of engineering progress, knowledge gained, and decisions made.">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="../index.html" class="logo">missy<span class="logo-dot">.</span></a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">
+                Menu
+            </button>
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-links">
+                    <li><a href="mission.html">Mission</a></li>
+                    <li><a href="journey.html">Journey</a></li>
+                    <li><a href="development.html">Development</a></li>
+                    <li><a href="progress.html" aria-current="page">Progress</a></li>
+                    <li><a href="participate.html">Participate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">SECTION 04 · HISTORICAL PROJECT RECORD</p>
+                <h1>Missy Development History</h1>
+                <p class="lead">
+                    A transparent record of engineering progress, knowledge gained, and decisions made.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-surface">
+            <div class="container">
+                <div class="callout">
+                    <p class="callout-title">Reporting Standard</p>
+                    <p>
+                        This history records only verified work and documented plans. No completion
+                        percentages, dates, test results, user feedback, or completed features are
+                        invented. Status labels used consistently across the site:
+                        <span class="status-badge status-completed">Completed</span>
+                        <span class="status-badge status-proposed">Proposed</span>
+                        <span class="status-badge status-in-progress">In Progress</span>
+                        <span class="status-badge status-planned">Planned</span>
+                        <span class="status-badge status-revised">Revised</span>
+                        <span class="status-badge status-deferred">Deferred</span>
+                        <span class="status-badge status-not-started">Not Started</span>
+                    </p>
+                </div>
+
+                <div class="filter-bar" role="region" aria-label="Filter development history">
+                    <span class="filter-label">Category:</span>
+                    <button type="button" class="filter-button" data-filter-category="all" aria-pressed="true">All</button>
+                    <button type="button" class="filter-button" data-filter-category="engineering" aria-pressed="false">A. Engineering Progress</button>
+                    <button type="button" class="filter-button" data-filter-category="knowledge" aria-pressed="false">B. Knowledge Progress</button>
+                    <button type="button" class="filter-button" data-filter-category="decision" aria-pressed="false">C. Decision History</button>
+
+                    <label for="status-filter" class="filter-label" style="margin-left: auto;">Status:</label>
+                    <select id="status-filter" class="filter-button" aria-label="Filter by status">
+                        <option value="all">All statuses</option>
+                        <option value="completed">Completed</option>
+                        <option value="proposed">Proposed</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="planned">Planned</option>
+                        <option value="revised">Revised</option>
+                        <option value="deferred">Deferred</option>
+                        <option value="not-started">Not Started</option>
+                    </select>
+                </div>
+
+                <p id="visible-entry-count" class="card-meta" aria-live="polite"></p>
+                <p id="no-matching-entries" class="placeholder-box is-hidden">
+                    No recorded entries match the selected category and status filter.
+                </p>
+
+                <!-- A. Engineering Progress -->
+                <div style="margin-top: 40px;">
+                    <p class="eyebrow">CATEGORY A</p>
+                    <h2>Engineering Progress</h2>
+                    <p style="color: var(--text-secondary); margin-top: 8px;">
+                        Record of what has actually been analyzed, specified, designed, implemented,
+                        tested, and released across development cycles.
+                    </p>
+
+                    <div class="timeline">
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="completed">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-completed">Completed</span>
+                                    <span class="card-meta">Date: Initial Project Record (Exact date not specified)</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 1. Founder Vision Documented</h3>
+                                <p>
+                                    The founder's initial vision ("Missy - My Initial Vision") and personal
+                                    motivation for solving relationship drift have been documented verbatim.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="mission.html" class="text-link">Read Mission documentation</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="proposed">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-proposed">Proposed</span>
+                                    <span class="epistemic-badge epistemic-assumption">Initial Framing</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 2. Problem Understanding</h3>
+                                <p>
+                                    Initial problem framing connects the founder's vision to the proposed
+                                    <strong>Missy 0.1 - Daily Calling Reminder</strong> ("Someone to call today.");
+                                    assumptions remain unvalidated pending Cycle 01 implementation and usage.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-01/problem-understanding.html" class="text-link">Open Problem Understanding</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="proposed">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-proposed">Proposed</span>
+                                    <span class="card-meta">MVP Scope Defined</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 3. Requirements Engineering</h3>
+                                <p>
+                                    Proposed Missy 0.1 MVP specification defines <code>FR-01</code>–<code>FR-09</code>,
+                                    7 non-functional requirements, and explicit v0.1 exclusions. Nothing is
+                                    implemented or tested yet.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-01/requirements.html" class="text-link">Open Requirements Engineering</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="proposed">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-proposed">Proposed</span>
+                                    <span class="card-meta">Diagrams Pending Owner</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 4. System Analysis</h3>
+                                <p>
+                                    Proposed actors, use cases (<code>UC-01</code>–<code>UC-06</code>), and
+                                    boundary behavior rules are structured; owner activity diagrams remain pending.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-01/analysis.html" class="text-link">Open Analysis</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="proposed">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-proposed">Proposed</span>
+                                    <span class="card-meta">Architecture Diagrams Pending Owner</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 5. System Design</h3>
+                                <p>
+                                    Proposed Android component mapping (Room/SQLite, RecyclerView,
+                                    WorkManager, Notifications, <code>ACTION_DIAL</code>) and technical constraints
+                                    are documented; initial architecture diagrams and Room schema will be added by the owner.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-01/design.html" class="text-link">Open System Design</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="planned">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-planned">Planned</span>
+                                    <span class="card-meta">10 Chapters Structured · Code Pending Owner</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 6. First Implementation</h3>
+                                <p>
+                                    Ten Android teaching chapters are structured for Missy 0.1. No application
+                                    code, database, WorkManager scheduling, notifications, or dialer integration
+                                    has been implemented yet.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-01/implementation.html" class="text-link">Open Implementation</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="planned">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-planned">Planned</span>
+                                    <span class="card-meta">Date: Pending</span>
+                                </div>
+                                <h3 class="card-title">Cycle 01 · 7. Testing and Evaluation</h3>
+                                <p>
+                                    Testing strategy, test execution, defect tracking, and honest evaluation of
+                                    the first working product.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-01/evaluation.html" class="text-link">Open Testing &amp; Evaluation</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="not-started">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-not-started">Not Started</span>
+                                    <span class="card-meta">Date: Pending Cycle 01 Completion</span>
+                                </div>
+                                <h3 class="card-title">Cycle 02 - External Discovery</h3>
+                                <p>
+                                    Not started unless the owner provides updated information. Will introduce
+                                    external research, comparison, gap analysis, and revised design.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-02/overview.html" class="text-link">Open Cycle 02 Overview</a>
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-entry" data-entry-category="engineering" data-entry-status="not-started">
+                            <div class="timeline-entry-card">
+                                <div class="badge-row">
+                                    <span class="status-badge status-not-started">Not Started</span>
+                                    <span class="card-meta">Date: Pending Cycle 02 Completion</span>
+                                </div>
+                                <h3 class="card-title">Cycle 03 - Continuous Improvement</h3>
+                                <p>
+                                    Not started unless the owner provides updated information. Will document
+                                    ongoing iterative improvements and release comparisons.
+                                </p>
+                                <p style="margin-top: 10px;">
+                                    <a href="cycles/cycle-03/overview.html" class="text-link">Open Cycle 03 Overview</a>
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- B. Knowledge Progress -->
+                <div style="margin-top: 56px;">
+                    <p class="eyebrow">CATEGORY B</p>
+                    <h2>Knowledge Progress</h2>
+                    <p style="color: var(--text-secondary); margin-top: 8px;">
+                        What the founder has learned or discovered during development-problem insights,
+                        technical lessons, software engineering concepts applied, testing insights, and
+                        research discoveries.
+                    </p>
+
+                    <div class="card-grid-2" style="margin-top: 24px;">
+                        <article class="card" data-entry-category="knowledge" data-entry-status="completed">
+                            <div class="badge-row">
+                                <span class="status-badge status-completed">Completed</span>
+                                <span class="card-meta">Date: Initial Project Record</span>
+                            </div>
+                            <h3 class="card-title">Separating Personal Assumptions from External Solutions</h3>
+                            <p>
+                                Recognizing that reading existing apps or research before building Cycle 01
+                                would hide the founder's genuine initial assumptions. Preserving Cycle 01 as
+                                an independent baseline creates a clear benchmark for Cycle 02 comparison.
+                            </p>
+                            <div class="card-footer">
+                                <a href="journey.html" class="text-link">See Journey Methodology</a>
+                            </div>
+                        </article>
+
+                        <article class="card card-subtle" data-entry-category="knowledge" data-entry-status="planned">
+                            <div class="badge-row">
+                                <span class="status-badge status-planned">Planned</span>
+                                <span class="epistemic-badge epistemic-placeholder">Awaiting Empirical Work</span>
+                            </div>
+                            <h3 class="card-title">Technical, Testing &amp; External Research Insights</h3>
+                            <p>
+                                Documentation will be added as this activity progresses. No technical lessons,
+                                usability findings, or external literature discoveries are claimed prior to
+                                real engineering work.
+                            </p>
+                            <div class="card-footer">
+                                <a href="cycles/cycle-01/evaluation.html" class="text-link">Cycle 01 Evaluation</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- C. Decision History -->
+                <div style="margin-top: 56px;">
+                    <p class="eyebrow">CATEGORY C</p>
+                    <h2>Decision History</h2>
+                    <p style="color: var(--text-secondary); margin-top: 8px;">
+                        Significant engineering and methodological decisions recorded with initial
+                        assumptions, evidence, reasoning, consequences, and reflection.
+                        Permanent record files are maintained in <code>records/decisions/</code>.
+                    </p>
+
+                    <article class="card decision-record" style="margin-top: 24px;" data-entry-category="decision" data-entry-status="completed">
+                        <div class="badge-row">
+                            <span class="status-badge status-completed">Completed</span>
+                            <span class="card-meta">DEC-001 · Methodological Decision</span>
+                        </div>
+                        <h3 class="card-title">Defer External Solution Research Until Cycle 02</h3>
+                        <dl>
+                            <dt>Date</dt>
+                            <dd>Undated - Recorded at Project Initiation (Pending Owner Date Entry)</dd>
+
+                            <dt>Initial assumption</dt>
+                            <dd>Building directly from personal experience will expose what the founder truly understands and overlooks about relationship drift.</dd>
+
+                            <dt>Evidence or observation</dt>
+                            <dd>Studying existing apps too early risks copying surface features instead of testing whether the founder's own problem framing holds up.</dd>
+
+                            <dt>Decision</dt>
+                            <dd>Restrict Cycle 01 to independent problem understanding, specification, design, implementation, and evaluation; introduce external research in Cycle 02.</dd>
+
+                            <dt>Reasoning</dt>
+                            <dd>Creates an honest educational contrast between independent reasoning (Cycle 01) and externally informed revision (Cycle 02).</dd>
+
+                            <dt>Consequence</dt>
+                            <dd>Cycle 01 may miss established patterns or edge cases, which is acceptable and expected because Cycle 02 explicitly performs gap analysis.</dd>
+
+                            <dt>Reflection</dt>
+                            <dd>Documentation will be added as Cycle 01 completes and Cycle 02 comparison begins.</dd>
+                        </dl>
+                        <p style="margin-top: 16px;">
+                            <a href="cycles/cycle-01/overview.html" class="text-link">View Cycle 01 Constraints</a>
+                        </p>
+                    </article>
+
+                    <article class="card card-subtle" style="margin-top: 20px;" data-entry-category="decision" data-entry-status="proposed">
+                        <div class="badge-row">
+                            <span class="status-badge status-proposed">Proposed</span>
+                            <span class="card-meta">DEC-002 · Cycle 01 Android Technical Decisions</span>
+                        </div>
+                        <h3 class="card-title">Missy 0.1 MVP Scope &amp; Android Component Boundaries</h3>
+                        <p>
+                            Proposed technical choices for Cycle 01: use <code>ACTION_DIAL</code> without direct-call
+                            permissions; use <code>WorkManager</code> for deferrable 24-hour background selection
+                            (without exact 9:00 AM guarantees); configure API 26+ notification channels and API 33+
+                            runtime permission; omit an unnecessary <code>Service</code>; and start with random
+                            selection without pretending to detect actual completed calls. Initial architecture
+                            diagrams and implementation remain pending with the owner.
+                        </p>
+                        <p style="margin-top: 10px;">
+                            <a href="cycles/cycle-01/design.html" class="text-link">Go to Cycle 01 System Design</a>
+                        </p>
+                    </article>
+                </div>
+
+                <div class="page-pager">
+                    <a href="development.html" class="pager-link">
+                        <span class="pager-dir">Previous Section</span>
+                        <span class="pager-title">Development - Cycle Index</span>
+                    </a>
+                    <a href="participate.html" class="pager-link pager-link-next">
+                        <span class="pager-dir">Next Section</span>
+                        <span class="pager-title">Participate - Contribute &amp; Follow</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">missy<span class="logo-dot">.</span></div>
+                    <p>
+                        An open software engineering journey and educational case study documenting
+                        the evolution of Missy by 🫪.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Sections</h2>
+                    <ul class="footer-links">
+                        <li><a href="mission.html">Mission</a></li>
+                        <li><a href="journey.html">Journey</a></li>
+                        <li><a href="development.html">Development</a></li>
+                        <li><a href="progress.html">Progress</a></li>
+                        <li><a href="participate.html">Participate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Cycles &amp; Source</h2>
+                    <ul class="footer-links">
+                        <li><a href="cycles/cycle-01/overview.html">Cycle 01 - Independent</a></li>
+                        <li><a href="cycles/cycle-02/overview.html">Cycle 02 - External Discovery</a></li>
+                        <li><a href="cycles/cycle-03/overview.html">Cycle 03 - Improvement</a></li>
+                        <li><a href="https://github.com/esti-tech" target="_blank" rel="noopener noreferrer">GitHub (@esti-tech)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>Missy - Documentation kept distinct from application source code.</span>
+<span>Created using Gemini 4 Hydrogen.</span>
+                                <span>Owner: 🫪</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Analysis - Cycle 01 | missy.</title>
+    <meta name="description" content="Cycle 01 Stage 3: Actors, use cases, use-case descriptions, activity diagram areas, and expected system behavior for Missy 0.1.">
+    <link rel="icon" type="image/svg+xml" href="../../../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+    <link rel="stylesheet" href="../../../assets/css/components.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="../../../index.html" class="logo">missy<span class="logo-dot">.</span></a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">
+                Menu
+            </button>
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-links">
+                    <li><a href="../../mission.html">Mission</a></li>
+                    <li><a href="../../journey.html">Journey</a></li>
+                    <li><a href="../../development.html" aria-current="page">Development</a></li>
+                    <li><a href="../../progress.html">Progress</a></li>
+                    <li><a href="../../participate.html">Participate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="../../../index.html">Home</a></li>
+                <li><a href="../../development.html">Development</a></li>
+                <li><a href="overview.html">Cycle 01</a></li>
+                <li aria-current="page">3. Analysis</li>
+            </ol>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <div class="badge-row">
+                    <span class="status-badge status-proposed">Proposed Analysis Structure</span>
+                    <span class="status-badge status-planned">Planned Diagrams</span>
+                </div>
+                <p class="eyebrow">CYCLE 01 · STAGE 03</p>
+                <h1>System Analysis</h1>
+                <p class="lead">
+                    Actors, use cases, use-case descriptions, activity diagrams, and expected system
+                    behavior for the proposed Missy 0.1 daily calling reminder.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-surface">
+            <div class="container">
+                <nav class="cycle-subnav" aria-label="Cycle 01 Stages">
+                    <div class="cycle-subnav-title">Cycle 01 Engineering Chapters</div>
+                    <ul class="cycle-subnav-links">
+                        <li><a href="overview.html">Overview</a></li>
+                        <li><a href="problem-understanding.html">1. Problem Understanding</a></li>
+                        <li><a href="requirements.html">2. Requirements</a></li>
+                        <li><a href="analysis.html" aria-current="page">3. Analysis</a></li>
+                        <li><a href="design.html">4. System Design</a></li>
+                        <li><a href="implementation.html">5. Implementation (10 Chapters)</a></li>
+                        <li><a href="evaluation.html">6. Testing &amp; Evaluation</a></li>
+                    </ul>
+                </nav>
+
+                <div class="callout callout-educational">
+                    <p class="callout-title">Educational Context · System Analysis</p>
+                    <p>
+                        System analysis defines <strong>who interacts with the system</strong>,
+                        <strong>which goals they accomplish</strong>, and <strong>how the system behaves
+                        under normal and edge conditions</strong>-before writing implementation code.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container-narrow prose">
+                <h2>1. Actors</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Actor</th>
+                                <th scope="col">Type</th>
+                                <th scope="col">Role in Missy 0.1</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>User</td>
+                                <td>Primary Human Actor</td>
+                                <td>Adds, views, and removes saved people; receives daily suggestions; chooses whether to tap Call (opening the dialer) or defer.</td>
+                            </tr>
+                            <tr>
+                                <td>Android Scheduler (WorkManager)</td>
+                                <td>Time / System Trigger</td>
+                                <td>Triggers periodic background work to select one saved person and post the daily notification even when the app is closed.</td>
+                            </tr>
+                            <tr>
+                                <td>Device Phone Dialer</td>
+                                <td>External System App</td>
+                                <td>Receives the phone number via <code>ACTION_DIAL</code>; leaves placing the actual call under explicit user control.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>2. Use Cases</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">UC ID</th>
+                                <th scope="col">Use Case</th>
+                                <th scope="col">Primary Actor</th>
+                                <th scope="col">Linked Req</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>UC-01</code></td>
+                                <td>Add Person to Remember List</td>
+                                <td>User</td>
+                                <td><code>FR-01</code></td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>UC-02</code></td>
+                                <td>View Saved People</td>
+                                <td>User</td>
+                                <td><code>FR-02</code></td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>UC-03</code></td>
+                                <td>Remove Saved Person</td>
+                                <td>User</td>
+                                <td><code>FR-03</code></td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>UC-04</code></td>
+                                <td>Run Daily Background Selection &amp; Notify</td>
+                                <td>Android Scheduler</td>
+                                <td><code>FR-04</code>, <code>FR-05</code>, <code>FR-06</code></td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>UC-05</code></td>
+                                <td>Open Phone Dialer from Suggestion</td>
+                                <td>User</td>
+                                <td><code>FR-07</code></td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>UC-06</code></td>
+                                <td>Postpone Daily Suggestion (Optional)</td>
+                                <td>User</td>
+                                <td><code>FR-08</code></td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>3. Use-Case Descriptions</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Field</th>
+                                <th scope="col"><code>UC-04</code> / <code>UC-05</code> Core Daily Reminder Flow (Proposed)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Goal</td>
+                                <td>Select one saved person daily in the background, notify the user, and open the dialer if the user taps Call.</td>
+                            </tr>
+                            <tr>
+                                <td>Preconditions</td>
+                                <td>At least one person is saved locally; background work is scheduled; notification permission is granted (Android 13+).</td>
+                            </tr>
+                            <tr>
+                                <td>Main Flow</td>
+                                <td>
+                                    1. Scheduled Worker executes.<br>
+                                    2. Worker queries saved people from local database.<br>
+                                    3. Worker randomly selects one person.<br>
+                                    4. App posts notification with the person's name.<br>
+                                    5. User taps Call.<br>
+                                    6. App launches phone dialer via <code>ACTION_DIAL</code> with the selected number.<br>
+                                    7. User decides whether to place the call.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Alternative Flows</td>
+                                <td>
+                                    <strong>Empty list:</strong> Worker exits cleanly without posting an error or empty notification.<br>
+                                    <strong>Notification permission denied:</strong> App handles denial gracefully without crashing.<br>
+                                    <strong>User taps Later (Optional):</strong> Suggestion is dismissed/postponed without guilt.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Postconditions</td>
+                                <td>Dialer is opened (if user tapped Call). Missy does not assume or record that an actual phone call occurred.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="placeholder-box">
+                    <strong>Detailed Use-Case Specifications (<code>UC-01</code>–<code>UC-06</code>)</strong>
+                    [The project owner will add complete step-by-step use-case tables and UML use-case diagrams here.]
+                </div>
+
+                <h2>4. Activity Diagrams</h2>
+                <div class="placeholder-box">
+                    <strong>Activity Diagrams - Owner Diagrams Area</strong>
+                    [The project owner will add activity diagrams illustrating the add-person flow, background worker selection flow, and notification-to-dialer flow here.]
+                </div>
+
+                <h2>5. System Behavior &amp; Boundary Rules</h2>
+                <ul>
+                    <li><strong>No automatic dialing:</strong> The system never initiates a phone call on its own; it only opens the dialer with the saved number.</li>
+                    <li><strong>Empty-list safety:</strong> Both the UI list screen and the background selection Worker must handle zero saved people without exceptions.</li>
+                    <li><strong>Permission denial resilience:</strong> On Android 13 (API 33) and higher, denying notification permission must not break adding, viewing, or removing saved people.</li>
+                    <li><strong>Approximate daily timing:</strong> Periodic WorkManager tasks with a 24-hour interval are deferrable and do not guarantee exact clock-time delivery (such as precisely 9:00 AM).</li>
+                    <li><strong>Suggestion vs. actual call data:</strong> Recording when someone was <em>suggested</em> is not the same as knowing when the user <em>actually called</em> them; Missy 0.1 must not pretend to observe call completion.</li>
+                </ul>
+
+                <div class="page-pager">
+                    <a href="requirements.html" class="pager-link">
+                        <span class="pager-dir">Stage 02</span>
+                        <span class="pager-title">Requirements Engineering</span>
+                    </a>
+                    <a href="design.html" class="pager-link pager-link-next">
+                        <span class="pager-dir">Stage 04</span>
+                        <span class="pager-title">System Design</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">missy<span class="logo-dot">.</span></div>
+                    <p>
+                        An open software engineering journey and educational case study documenting
+                        the evolution of Missy by 🫪.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Sections</h2>
+                    <ul class="footer-links">
+                        <li><a href="../../mission.html">Mission</a></li>
+                        <li><a href="../../journey.html">Journey</a></li>
+                        <li><a href="../../development.html">Development</a></li>
+                        <li><a href="../../progress.html">Progress</a></li>
+                        <li><a href="../../participate.html">Participate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Cycles &amp; Source</h2>
+                    <ul class="footer-links">
+                        <li><a href="overview.html">Cycle 01 - Independent</a></li>
+                        <li><a href="../cycle-02/overview.html">Cycle 02 - External Discovery</a></li>
+                        <li><a href="../cycle-03/overview.html">Cycle 03 - Improvement</a></li>
+                        <li><a href="https://github.com/esti-tech" target="_blank" rel="noopener noreferrer">GitHub (@esti-tech)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>Missy - Documentation kept distinct from application source code.</span>
+<span>Created using Gemini 4 Hydrogen.</span>
+                                <span>Owner: 🫪</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../../assets/js/main.js"></script>
+</body>
+</html>

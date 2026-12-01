@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implementation - 10 Android Teaching Chapters - Cycle 01 | missy.</title>
+    <meta name="description" content="Cycle 01 Stage 5: Ten structured Android teaching chapters for Missy 0.1, ready for the owner's step-by-step Kotlin tutorials and screenshots.">
+    <link rel="icon" type="image/svg+xml" href="../../../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+    <link rel="stylesheet" href="../../../assets/css/components.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="../../../index.html" class="logo">missy<span class="logo-dot">.</span></a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">
+                Menu
+            </button>
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-links">
+                    <li><a href="../../mission.html">Mission</a></li>
+                    <li><a href="../../journey.html">Journey</a></li>
+                    <li><a href="../../development.html" aria-current="page">Development</a></li>
+                    <li><a href="../../progress.html">Progress</a></li>
+                    <li><a href="../../participate.html">Participate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="../../../index.html">Home</a></li>
+                <li><a href="../../development.html">Development</a></li>
+                <li><a href="overview.html">Cycle 01</a></li>
+                <li aria-current="page">5. Implementation</li>
+            </ol>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <div class="badge-row">
+                    <span class="status-badge status-planned">Planned Implementation</span>
+                    <span class="epistemic-badge epistemic-placeholder">Not Yet Implemented · Owner Tutorials Pending</span>
+                </div>
+                <p class="eyebrow">CYCLE 01 · STAGE 05</p>
+                <h1>Implementation - Android Teaching Chapters</h1>
+                <p class="lead">
+                    Ten connected Android engineering chapters structured around Missy 0.1, ready for
+                    the project owner to publish step-by-step Kotlin walkthroughs, screenshots, and
+                    real implementation observations.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-surface">
+            <div class="container">
+                <nav class="cycle-subnav" aria-label="Cycle 01 Stages">
+                    <div class="cycle-subnav-title">Cycle 01 Engineering Chapters</div>
+                    <ul class="cycle-subnav-links">
+                        <li><a href="overview.html">Overview</a></li>
+                        <li><a href="problem-understanding.html">1. Problem Understanding</a></li>
+                        <li><a href="requirements.html">2. Requirements</a></li>
+                        <li><a href="analysis.html">3. Analysis</a></li>
+                        <li><a href="design.html">4. System Design</a></li>
+                        <li><a href="implementation.html" aria-current="page">5. Implementation (10 Chapters)</a></li>
+                        <li><a href="evaluation.html">6. Testing &amp; Evaluation</a></li>
+                    </ul>
+                </nav>
+
+                <div class="callout">
+                    <p class="callout-title">Implementation Status &amp; Editorial Boundary</p>
+                    <p>
+                        <strong>Missy 0.1 has not been implemented yet.</strong> The database,
+                        WorkManager scheduling, notifications, and dialer integration are proposed and
+                        planned-not completed or tested. Step-by-step tutorials, Kotlin source
+                        explanations, and Android Studio screenshots will be authored and added directly
+                        by the project owner inside each chapter's reserved slots.
+                    </p>
+                </div>
+
+                <nav class="chapter-toc" aria-label="Implementation Chapters Index">
+                    <div class="chapter-toc-title">Ten Teaching Chapters - Jump Index</div>
+                    <ol class="chapter-toc-grid">
+                        <li><a href="#chapter-01">01. Android application structure</a></li>
+                        <li><a href="#chapter-02">02. Activities and navigation</a></li>
+                        <li><a href="#chapter-03">03. Local data management with Room</a></li>
+                        <li><a href="#chapter-04">04. RecyclerView and people list</a></li>
+                        <li><a href="#chapter-05">05. Intents and calling functionality</a></li>
+                        <li><a href="#chapter-06">06. Background execution with WorkManager</a></li>
+                        <li><a href="#chapter-07">07. Android notifications</a></li>
+                        <li><a href="#chapter-08">08. BroadcastReceiver and notification actions</a></li>
+                        <li><a href="#chapter-09">09. Services and background execution concepts</a></li>
+                        <li><a href="#chapter-10">10. Integration and complete workflow</a></li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container-narrow prose">
+
+                <!-- CHAPTER 01 -->
+                <article id="chapter-01" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 01 of 10</span>
+                        </div>
+                        <h2>1. Android Application Structure</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Establishes the baseline Android project skeleton, package organization, manifest configuration, and application lifecycle foundation for Missy 0.1.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Understand how an Android project separates UI, data, and background work packages.</li>
+                            <li>Recognize how the Android application lifecycle behaves across process creation, termination, and restart.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p>Application structure, project modules/packages, AndroidManifest, and <strong>Application lifecycle and process management</strong>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Missy 0.1 must persist saved people and scheduled reminders reliably even after the user closes the UI or the OS terminates the app process.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Keep Cycle 01 single-module and clean, grouping responsibilities by feature/layer without introducing over-engineered multi-module complexity.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Inspect why Android may kill a backgrounded app process at any time, and trace what state in Missy must survive process death.</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 02 -->
+                <article id="chapter-02" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 02 of 10</span>
+                        </div>
+                        <h2>2. Activities and Navigation</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Covers the entry screen(s) of Missy 0.1, navigating between viewing saved people and adding a new person, and preserving a calm, minimal interface.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Understand Activity lifecycle callbacks and explicit Intent navigation between screens.</li>
+                            <li>Handle configuration changes and empty-state screens cleanly.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>Activities</strong>, explicit <strong>Intents</strong>, and Activity lifecycle management.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Users need straightforward screens to view their saved people (<code>FR-02</code>) and navigate to add a person's name and phone number (<code>FR-01</code>).</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Keep navigation minimal and explicit for the small Cycle 01 MVP scope rather than adding unnecessary tabs or social feeds.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Compare handling empty-list state (`NFR-05`) in the main Activity versus assuming at least one record always exists.</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 03 -->
+                <article id="chapter-03" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 03 of 10</span>
+                        </div>
+                        <h2>3. Local Data Management with Room</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Implements persistent local storage for saved names and phone numbers so user data survives application restarts while staying private on the device.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Model relational data in Android using Room over SQLite.</li>
+                            <li>Separate database access from UI code using Entity, DAO, and Repository abstractions.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>Room and SQLite</strong>, <strong>Entity, DAO, and Repository</strong>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Supports adding, viewing, and removing saved people (<code>FR-01</code>–<code>FR-03</code>), guarantees persistence across restarts (<code>NFR-01</code>), and keeps personal data local to the device (<code>NFR-07</code>).</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Use local Room/SQLite persistence instead of cloud sync or device contact-book synchronization in version 0.1, keeping manual curation explicit and private.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Explain why storing a <em>suggestion timestamp</em> must remain distinct from claiming an <em>actual call timestamp</em> when designing the Entity schema.</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 04 -->
+                <article id="chapter-04" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 04 of 10</span>
+                        </div>
+                        <h2>4. RecyclerView and People List</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Builds the scrollable list display for viewing saved people and supporting item removal cleanly.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Implement an Adapter and ViewHolder pattern with <code>RecyclerView</code>.</li>
+                            <li>Connect list row actions (such as removing a saved person) back to Repository updates.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>RecyclerView</strong> (Adapter, ViewHolder, LayoutManager, item updates).</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Displays saved people (<code>FR-02</code>) and enables removing an entry (<code>FR-03</code>) cleanly regardless of list size.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Use standard <code>RecyclerView</code> row binding focused strictly on name, number, and remove/call controls-without friendship rankings or popularity metrics.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Trace how ViewHolder recycling works and what happens visually when the last person is removed from the list.</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 05 -->
+                <article id="chapter-05" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 05 of 10</span>
+                        </div>
+                        <h2>5. Intents and Calling Functionality</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Connects a Missy reminder or person entry to the Android system phone dialer using an implicit Intent.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Distinguish between <code>Intent.ACTION_DIAL</code> and <code>Intent.ACTION_CALL</code>.</li>
+                            <li>Understand permission implications and user consent boundaries in Android calling workflows.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p>Implicit <strong>Intents</strong> (<code>ACTION_DIAL</code> with <code>tel:</code> URI) and system app handoff.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Fulfills <code>FR-07</code> ("Open the phone dialer using the selected number") while guaranteeing <code>NFR-03</code> ("Calls must only be initiated through an explicit user action").</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p><strong>Use <code>ACTION_DIAL</code> to open the dialer. Do not request direct-call permission for this workflow.</strong> Missy must never initiate a phone call automatically.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Why is <code>ACTION_DIAL</code> preferable to <code>ACTION_CALL</code> here from both a permission-minimization and user-trust perspective?</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 06 -->
+                <article id="chapter-06" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 06 of 10</span>
+                        </div>
+                        <h2>6. Background Execution with WorkManager</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Schedules deferrable, persistent daily background work to pick one random saved person even when Missy is not open.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Configure periodic background tasks with <code>WorkManager</code> and implement a <code>Worker</code>.</li>
+                            <li>Understand why periodic WorkManager tasks respect OS battery optimizations and do not fire at an exact clock minute.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>WorkManager and Worker</strong>, periodic work scheduling, and <strong>Android background execution restrictions</strong>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Implements random daily selection (<code>FR-04</code>) and daily background scheduling (<code>FR-05</code>) without requiring the user to keep the app open (<code>NFR-02</code>, <code>NFR-06</code>).</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Use <strong>WorkManager</strong> for deferrable persistent background work with simple random selection. Explicitly recognize that a 24-hour periodic interval does not guarantee execution at precisely 9:00 AM, and safely no-op if the saved people list is empty (<code>NFR-05</code>).</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Compare WorkManager periodic work with exact alarms, and explain why a reminder to call a friend fits deferrable work better than an exact alarm in Cycle 01.</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 07 -->
+                <article id="chapter-07" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 07 of 10</span>
+                        </div>
+                        <h2>7. Android Notifications</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Displays the daily calling reminder notification cleanly across modern Android API levels, including channels and runtime permission handling.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Create and register a notification channel required on Android 8.0 (API 26) and later.</li>
+                            <li>Request runtime notification permission on Android 13 (API 33) and later, and degrade gracefully if denied.</li>
+                            <li>Attach a <code>PendingIntent</code> so tapping the notification opens the expected action or screen.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>Notification channels</strong>, <strong>Notification permissions</strong>, <strong>Runtime permissions</strong>, and <strong>PendingIntent</strong>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Delivers the daily suggestion containing the selected person's name (<code>FR-06</code>) while handling notification permission denial gracefully (<code>NFR-04</code>).</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Create a dedicated notification channel for Android 8.0+ (API 26+), request <code>POST_NOTIFICATIONS</code> responsibly on Android 13+ (API 33+), and keep notification copy calm and non-guilting.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Trace what happens on Android 13+ if the user denies notification permission-how does Missy remain helpful without nagging?</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 08 -->
+                <article id="chapter-08" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 08 of 10</span>
+                        </div>
+                        <h2>8. BroadcastReceiver and Notification Actions</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Explores handling notification action buttons (such as Call or Later) and appropriate system/app broadcasts via <code>BroadcastReceiver</code> and <code>PendingIntent</code>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Understand how <code>BroadcastReceiver</code> receives short-lived event intents asynchronously.</li>
+                            <li>Route notification action taps safely using <code>PendingIntent</code> flags (including mutability flags on modern Android).</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>BroadcastReceiver</strong> and <strong>PendingIntent</strong> for notification action handling.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Supports interactive notification actions-opening the dialer on Call (<code>FR-07</code>) or dismissing/postponing on Later (<code>FR-08</code>)-and understanding broadcast event lifecycles.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Use <code>BroadcastReceiver</code> only for appropriate broadcast/action events and ensure a Call action opens the system dialer (<code>ACTION_DIAL</code>) rather than placing a call directly.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step implementation process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the implementation and code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add screenshots documenting this development stage.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record actual build results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Why is a <code>BroadcastReceiver</code> designed only for brief work, and when should it hand off long-running work or UI navigation?</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 09 -->
+                <article id="chapter-09" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Conceptual Study</span>
+                            <span class="card-meta">Chapter 09 of 10</span>
+                        </div>
+                        <h2>9. Services and Background Execution Concepts</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Examines Android <code>Service</code> and <code>Foreground Service</code> components, why Android restricts background services, and how engineers decide <em>not</em> to use a Service.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Distinguish between started/bound <code>Service</code>, <code>Foreground Service</code>, and <code>WorkManager</code>.</li>
+                            <li>Understand Android background execution limits introduced to protect battery and user privacy.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p><strong>Service and Foreground Service concepts</strong> and <strong>Android background execution restrictions</strong>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Missy's daily reminder is short, deferrable work-not continuous audio playback or live location tracking-so understanding Services explains why Missy intentionally chooses <code>WorkManager</code> instead.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p><strong>A Service is not required for the daily reminder workflow.</strong> Do not add an unnecessary Service or persistent foreground notification simply to demonstrate the API.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add comparative diagrams or conceptual walkthrough notes explaining Services vs. WorkManager here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add conceptual code comparisons or architectural notes here (without adding an unnecessary Service to Missy 0.1).]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add background-execution comparison diagrams here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record observations on why avoiding an unnecessary Service simplifies Missy 0.1.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>List three Android use cases that genuinely require a Foreground Service, and explain why Missy's daily calling suggestion does not.</p>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 10 -->
+                <article id="chapter-10" class="chapter-block">
+                    <div class="chapter-block-header">
+                        <div class="badge-row">
+                            <span class="status-badge status-planned">Planned</span>
+                            <span class="card-meta">Chapter 10 of 10</span>
+                        </div>
+                        <h2>10. Integration and Complete Workflow</h2>
+                    </div>
+
+                    <div class="chapter-subsection">
+                        <h3>1. Chapter Introduction</h3>
+                        <p>Brings all components together end-to-end: saving people in Room, displaying them in RecyclerView, scheduling WorkManager, posting a notification, and opening the dialer via <code>ACTION_DIAL</code>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>2. Learning Objectives</h3>
+                        <ul>
+                            <li>Trace data and control flow across UI, Repository, Room, WorkManager, Notification, and Dialer layers.</li>
+                            <li>Verify edge cases across process restarts, empty lists, and denied permissions.</li>
+                        </ul>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>3. Android Concept</h3>
+                        <p>End-to-end integration of Activities, RecyclerView, Room, WorkManager, Notifications, PendingIntent, BroadcastReceiver, and <strong>Application lifecycle</strong>.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>4. Why the Concept Is Needed in Missy</h3>
+                        <p>Demonstrates how individual Android building blocks cooperate to deliver the complete Missy 0.1 daily calling reminder workflow.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>5. Engineering Decision</h3>
+                        <p>Validate the complete workflow against Cycle 01's minimal MVP requirements (<code>FR-01</code>–<code>FR-07</code>, <code>NFR-01</code>–<code>NFR-07</code>) and document honest limitations before Cycle 02 begins.</p>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>6. Step-by-Step Development</h3>
+                        <div class="owner-slot">[The project owner will add the step-by-step integration process here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>7. Code Examples</h3>
+                        <div class="owner-slot">[The project owner will add the integrated application code explanation here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>8. Screenshots and Diagrams</h3>
+                        <div class="owner-slot">[The project owner will add end-to-end Android Studio and device/emulator screenshots here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>9. Result and Observations</h3>
+                        <div class="owner-slot">[The project owner will record end-to-end integration results and observations here.]</div>
+                    </div>
+                    <div class="chapter-subsection">
+                        <h3>10. Student Exercise or Reflection</h3>
+                        <p>Walk through all seven workflow steps from adding a person to opening the dialer, and identify which step represents a suggestion versus an unverified real-world call.</p>
+                    </div>
+                </article>
+
+                <div class="page-pager">
+                    <a href="design.html" class="pager-link">
+                        <span class="pager-dir">Stage 04</span>
+                        <span class="pager-title">System Design</span>
+                    </a>
+                    <a href="evaluation.html" class="pager-link pager-link-next">
+                        <span class="pager-dir">Stage 06</span>
+                        <span class="pager-title">Testing &amp; Evaluation</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">missy<span class="logo-dot">.</span></div>
+                    <p>
+                        An open software engineering journey and educational case study documenting
+                        the evolution of Missy by 🫪.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Sections</h2>
+                    <ul class="footer-links">
+                        <li><a href="../../mission.html">Mission</a></li>
+                        <li><a href="../../journey.html">Journey</a></li>
+                        <li><a href="../../development.html">Development</a></li>
+                        <li><a href="../../progress.html">Progress</a></li>
+                        <li><a href="../../participate.html">Participate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Cycles &amp; Source</h2>
+                    <ul class="footer-links">
+                        <li><a href="overview.html">Cycle 01 - Independent</a></li>
+                        <li><a href="../cycle-02/overview.html">Cycle 02 - External Discovery</a></li>
+                        <li><a href="../cycle-03/overview.html">Cycle 03 - Improvement</a></li>
+                        <li><a href="https://github.com/esti-tech" target="_blank" rel="noopener noreferrer">GitHub (@esti-tech)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>Missy - Documentation kept distinct from application source code.</span>
+<span>Created using Gemini 4 Hydrogen.</span>
+                                <span>Owner: 🫪</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../../assets/js/main.js"></script>
+</body>
+</html>

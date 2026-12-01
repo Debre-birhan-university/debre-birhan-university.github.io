@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing and Evaluation - Cycle 01 | missy.</title>
+    <meta name="description" content="Cycle 01 Stage 6: Test strategy, planned test cases, defects, limitations, requirements evaluation, and lessons learned for Missy 0.1.">
+    <link rel="icon" type="image/svg+xml" href="../../../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+    <link rel="stylesheet" href="../../../assets/css/components.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="../../../index.html" class="logo">missy<span class="logo-dot">.</span></a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">
+                Menu
+            </button>
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-links">
+                    <li><a href="../../mission.html">Mission</a></li>
+                    <li><a href="../../journey.html">Journey</a></li>
+                    <li><a href="../../development.html" aria-current="page">Development</a></li>
+                    <li><a href="../../progress.html">Progress</a></li>
+                    <li><a href="../../participate.html">Participate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="../../../index.html">Home</a></li>
+                <li><a href="../../development.html">Development</a></li>
+                <li><a href="overview.html">Cycle 01</a></li>
+                <li aria-current="page">6. Testing &amp; Evaluation</li>
+            </ol>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <div class="badge-row">
+                    <span class="status-badge status-planned">Planned Evaluation</span>
+                    <span class="epistemic-badge epistemic-placeholder">No Test Results Exist Yet</span>
+                </div>
+                <p class="eyebrow">CYCLE 01 · STAGE 06</p>
+                <h1>Testing and Evaluation</h1>
+                <p class="lead">
+                    Test strategy, test cases, expected vs. actual results, defects, limitations,
+                    evaluation against requirements, and lessons learned for Missy 0.1.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-surface">
+            <div class="container">
+                <nav class="cycle-subnav" aria-label="Cycle 01 Stages">
+                    <div class="cycle-subnav-title">Cycle 01 Engineering Chapters</div>
+                    <ul class="cycle-subnav-links">
+                        <li><a href="overview.html">Overview</a></li>
+                        <li><a href="problem-understanding.html">1. Problem Understanding</a></li>
+                        <li><a href="requirements.html">2. Requirements</a></li>
+                        <li><a href="analysis.html">3. Analysis</a></li>
+                        <li><a href="design.html">4. System Design</a></li>
+                        <li><a href="implementation.html">5. Implementation (10 Chapters)</a></li>
+                        <li><a href="evaluation.html" aria-current="page">6. Testing &amp; Evaluation</a></li>
+                    </ul>
+                </nav>
+
+                <div class="callout callout-educational">
+                    <p class="callout-title">Educational Context · Verification &amp; Validation</p>
+                    <p>
+                        Writing test cases before implementation clarifies what "working" actually
+                        means-including edge cases like empty lists and denied runtime permissions-while
+                        never claiming a test has passed before the code is built and executed.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container-narrow prose">
+                <div class="callout">
+                    <p class="callout-title">Testing Integrity Notice</p>
+                    <p>
+                        Missy 0.1 has not yet been implemented. WorkManager scheduling, notifications,
+                        Room persistence, and dialer integration have <strong>not</strong> been tested,
+                        and no test results or screenshots exist yet.
+                    </p>
+                </div>
+
+                <h2>1. Test Strategy</h2>
+                <p>
+                    Verification for Missy 0.1 will cover local data persistence across app restarts,
+                    random selection safety on empty and populated lists, background WorkManager
+                    execution while the app is closed, Android 8+ notification channel creation and
+                    Android 13+ permission denial handling, and <code>ACTION_DIAL</code> handoff without
+                    direct calling.
+                </p>
+
+                <h2>2. Planned Test Cases &amp; Expected Results</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Target</th>
+                                <th scope="col">Scenario</th>
+                                <th scope="col">Expected Result</th>
+                                <th scope="col">Actual Result</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>TC-01</code></td>
+                                <td><code>FR-01</code>, <code>FR-02</code>, <code>NFR-01</code></td>
+                                <td>Add a person's name and phone number, force-stop app, and relaunch.</td>
+                                <td>Person appears in RecyclerView before and after restart.</td>
+                                <td>Not run yet.</td>
+                                <td><span class="status-badge status-planned">Planned</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>TC-02</code></td>
+                                <td><code>FR-03</code></td>
+                                <td>Remove a saved person and relaunch the app.</td>
+                                <td>Person is deleted from Room storage and no longer appears.</td>
+                                <td>Not run yet.</td>
+                                <td><span class="status-badge status-planned">Planned</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>TC-03</code></td>
+                                <td><code>FR-04</code>, <code>NFR-05</code></td>
+                                <td>Run selection Worker when zero people are saved.</td>
+                                <td>Worker exits cleanly without errors or crashes.</td>
+                                <td>Not run yet.</td>
+                                <td><span class="status-badge status-planned">Planned</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>TC-04</code></td>
+                                <td><code>FR-05</code>, <code>FR-06</code>, <code>NFR-02</code></td>
+                                <td>Trigger scheduled Worker while app UI is closed.</td>
+                                <td>One person is selected and notification displays their name.</td>
+                                <td>Not run yet.</td>
+                                <td><span class="status-badge status-planned">Planned</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>TC-05</code></td>
+                                <td><code>NFR-04</code></td>
+                                <td>Deny notification permission on Android 13+ and use app.</td>
+                                <td>App handles denial gracefully; managing saved people still works.</td>
+                                <td>Not run yet.</td>
+                                <td><span class="status-badge status-planned">Planned</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>TC-06</code></td>
+                                <td><code>FR-07</code>, <code>NFR-03</code></td>
+                                <td>Tap Call action on suggestion notification.</td>
+                                <td>System dialer opens via <code>ACTION_DIAL</code> with number pre-filled; no automatic call placed.</td>
+                                <td>Not run yet.</td>
+                                <td><span class="status-badge status-planned">Planned</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>3. Actual Results</h2>
+                <div class="placeholder-box">
+                    <strong>Pending Test Execution</strong>
+                    [The project owner will add actual test results, device versions tested, and verification evidence here after implementing and testing Missy 0.1.]
+                </div>
+
+                <h2>4. Defects</h2>
+                <div class="placeholder-box">
+                    <strong>Defect Log</strong>
+                    [The project owner will record defects discovered during Missy 0.1 testing and their resolution status here.]
+                </div>
+
+                <h2>5. Known Design &amp; Scope Limitations</h2>
+                <ul>
+                    <li><strong>Approximate reminder timing:</strong> Periodic WorkManager work with a 24-hour interval respects Android constraints and does not guarantee delivery at an exact clock time such as 9:00 AM.</li>
+                    <li><strong>Random selection:</strong> Simple random choice may suggest the same person on consecutive days or omit someone temporarily; it does not track whether a call actually happened.</li>
+                    <li><strong>No call verification:</strong> Missy 0.1 does not read call logs and cannot distinguish between tapping Call and completing a real conversation.</li>
+                    <li><strong>Local-only storage:</strong> Clearing app data or switching phones does not preserve saved people in version 0.1.</li>
+                </ul>
+                <div class="placeholder-box">
+                    <strong>Additional Runtime Limitations Discovered in Testing</strong>
+                    [The project owner will add any limitations observed during real usage and testing here.]
+                </div>
+
+                <h2>6. Evaluation Against Requirements</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Requirement</th>
+                                <th scope="col">Priority</th>
+                                <th scope="col">Evaluation Outcome</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>FR-01</code>–<code>FR-07</code> (Core MVP)</td>
+                                <td>Must</td>
+                                <td>Awaiting implementation and test execution.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-08</code> (Postpone suggestion)</td>
+                                <td>Optional</td>
+                                <td>Awaiting implementation and test execution.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-09</code> (Configure reminder time)</td>
+                                <td>Later</td>
+                                <td>Deferred beyond core MVP essentials.</td>
+                                <td><span class="status-badge status-planned">Planned (Later)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>7. Lessons Learned</h2>
+                <div class="placeholder-box">
+                    <strong>Cycle 01 Lessons &amp; Transition to Cycle 02</strong>
+                    [The project owner will add reflections and lessons learned from building and testing Missy 0.1 here before starting Cycle 02 external discovery.]
+                </div>
+
+                <div class="page-pager">
+                    <a href="implementation.html" class="pager-link">
+                        <span class="pager-dir">Stage 05</span>
+                        <span class="pager-title">Implementation (10 Chapters)</span>
+                    </a>
+                    <a href="../cycle-02/overview.html" class="pager-link pager-link-next">
+                        <span class="pager-dir">Next Cycle</span>
+                        <span class="pager-title">Cycle 02 - Overview</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">missy<span class="logo-dot">.</span></div>
+                    <p>
+                        An open software engineering journey and educational case study documenting
+                        the evolution of Missy by 🫪.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Sections</h2>
+                    <ul class="footer-links">
+                        <li><a href="../../mission.html">Mission</a></li>
+                        <li><a href="../../journey.html">Journey</a></li>
+                        <li><a href="../../development.html">Development</a></li>
+                        <li><a href="../../progress.html">Progress</a></li>
+                        <li><a href="../../participate.html">Participate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Cycles &amp; Source</h2>
+                    <ul class="footer-links">
+                        <li><a href="overview.html">Cycle 01 - Independent</a></li>
+                        <li><a href="../cycle-02/overview.html">Cycle 02 - External Discovery</a></li>
+                        <li><a href="../cycle-03/overview.html">Cycle 03 - Improvement</a></li>
+                        <li><a href="https://github.com/esti-tech" target="_blank" rel="noopener noreferrer">GitHub (@esti-tech)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>Missy - Documentation kept distinct from application source code.</span>
+<span>Created using Gemini 4 Hydrogen.</span>
+                                <span>Owner: 🫪</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../../assets/js/main.js"></script>
+</body>
+</html>

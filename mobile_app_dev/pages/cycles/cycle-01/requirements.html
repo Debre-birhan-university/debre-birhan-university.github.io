@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requirements Engineering - Cycle 01 | missy.</title>
+    <meta name="description" content="Cycle 01 Stage 2: Proposed MVP functional requirements (FR-01 to FR-09), non-functional requirements, and explicit exclusions for Missy 0.1.">
+    <link rel="icon" type="image/svg+xml" href="../../../assets/images/favicon.svg">
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+    <link rel="stylesheet" href="../../../assets/css/components.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="navbar">
+            <a href="../../../index.html" class="logo">missy<span class="logo-dot">.</span></a>
+            <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">
+                Menu
+            </button>
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-links">
+                    <li><a href="../../mission.html">Mission</a></li>
+                    <li><a href="../../journey.html">Journey</a></li>
+                    <li><a href="../../development.html" aria-current="page">Development</a></li>
+                    <li><a href="../../progress.html">Progress</a></li>
+                    <li><a href="../../participate.html">Participate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol>
+                <li><a href="../../../index.html">Home</a></li>
+                <li><a href="../../development.html">Development</a></li>
+                <li><a href="overview.html">Cycle 01</a></li>
+                <li aria-current="page">2. Requirements Engineering</li>
+            </ol>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <div class="badge-row">
+                    <span class="status-badge status-proposed">Proposed MVP Specification</span>
+                    <span class="epistemic-badge epistemic-assumption">Not Yet Implemented or Tested</span>
+                </div>
+                <p class="eyebrow">CYCLE 01 · STAGE 02</p>
+                <h1>Requirements Engineering</h1>
+                <p class="lead">
+                    MVP functional requirements, non-functional requirements, and explicit exclusions
+                    for Missy 0.1 - Daily Calling Reminder.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-surface">
+            <div class="container">
+                <nav class="cycle-subnav" aria-label="Cycle 01 Stages">
+                    <div class="cycle-subnav-title">Cycle 01 Engineering Chapters</div>
+                    <ul class="cycle-subnav-links">
+                        <li><a href="overview.html">Overview</a></li>
+                        <li><a href="problem-understanding.html">1. Problem Understanding</a></li>
+                        <li><a href="requirements.html" aria-current="page">2. Requirements</a></li>
+                        <li><a href="analysis.html">3. Analysis</a></li>
+                        <li><a href="design.html">4. System Design</a></li>
+                        <li><a href="implementation.html">5. Implementation (10 Chapters)</a></li>
+                        <li><a href="evaluation.html">6. Testing &amp; Evaluation</a></li>
+                    </ul>
+                </nav>
+
+                <div class="callout callout-educational">
+                    <p class="callout-title">Educational Context · Requirements Engineering</p>
+                    <p>
+                        Clear requirements separate <strong>must-have MVP scope</strong> from optional
+                        ideas and explicit exclusions. Defining what the first release will <em>not</em>
+                        do protects a small team or solo founder from scope creep before a working
+                        baseline exists.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="callout">
+                    <p class="callout-title">Status Integrity · Proposed Requirements</p>
+                    <p>
+                        All requirements below belong to the <strong>proposed</strong> Missy 0.1 MVP.
+                        None of these capabilities have been implemented, tested, or released yet.
+                    </p>
+                </div>
+
+                <h2 style="margin-top: 36px;">1. MVP Functional Requirements</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Requirement</th>
+                                <th scope="col">Priority</th>
+                                <th scope="col">Rationale &amp; Scope Note</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>FR-01</code></td>
+                                <td>Add a person's name and phone number</td>
+                                <td>Must</td>
+                                <td>Allows the user to manually build their personal list of people to remember.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-02</code></td>
+                                <td>View saved people</td>
+                                <td>Must</td>
+                                <td>Lets the user review who is currently included in their calling reminder list.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-03</code></td>
+                                <td>Remove a saved person</td>
+                                <td>Must</td>
+                                <td>Gives the user full control to update or trim their list at any time.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-04</code></td>
+                                <td>Select one person randomly</td>
+                                <td>Must</td>
+                                <td>Provides a simple, transparent baseline mechanism to pick one daily suggestion without complex algorithms.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-05</code></td>
+                                <td>Schedule daily background work</td>
+                                <td>Must</td>
+                                <td>Runs daily person selection via Android background work even when the app is closed.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-06</code></td>
+                                <td>Display a notification with the selected person's name</td>
+                                <td>Must</td>
+                                <td>Presents the daily "Someone worth calling today" prompt respectfully on the device.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-07</code></td>
+                                <td>Open the phone dialer using the selected number</td>
+                                <td>Must</td>
+                                <td>When the user taps Call, opens the dialer (`ACTION_DIAL`) so the user explicitly decides whether to call.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-08</code></td>
+                                <td>Postpone a suggestion</td>
+                                <td>Optional</td>
+                                <td>Supports deferring a prompt (e.g., tapping "Later") without creating pressure or guilt.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>FR-09</code></td>
+                                <td>Configure preferred reminder time</td>
+                                <td>Later</td>
+                                <td>Deferred beyond core MVP essentials; periodic WorkManager intervals do not guarantee exact clock times.</td>
+                                <td><span class="status-badge status-planned">Planned (Later)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 style="margin-top: 44px;">2. Non-Functional Requirements</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Category</th>
+                                <th scope="col">Requirement</th>
+                                <th scope="col">Verification Target</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>NFR-01</code></td>
+                                <td>Persistence</td>
+                                <td>Saved people must persist after application restarts.</td>
+                                <td>Verify saved names and numbers remain intact after force-stopping and relaunching the app.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>NFR-02</code></td>
+                                <td>Background Reliability</td>
+                                <td>The application must not require the user to keep it open for scheduled work.</td>
+                                <td>Verify scheduled WorkManager execution occurs after closing the UI process.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>NFR-03</code></td>
+                                <td>User Autonomy &amp; Safety</td>
+                                <td>Calls must only be initiated through an explicit user action.</td>
+                                <td>Verify Missy opens the dialer via `ACTION_DIAL` and never places a call directly.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>NFR-04</code></td>
+                                <td>Permissions &amp; Resilience</td>
+                                <td>Notification permission denial must be handled gracefully.</td>
+                                <td>Verify app remains usable for managing saved people when notification permission is denied on Android 13+.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>NFR-05</code></td>
+                                <td>Edge-Case Handling</td>
+                                <td>An empty people list must be handled without errors.</td>
+                                <td>Verify UI and background Worker exit cleanly with no crash when zero people are saved.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>NFR-06</code></td>
+                                <td>Platform Compliance</td>
+                                <td>Background execution must respect Android restrictions.</td>
+                                <td>Use WorkManager rather than disallowed background services for deferrable daily work.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>NFR-07</code></td>
+                                <td>Privacy</td>
+                                <td>Personal data should initially remain local to the device.</td>
+                                <td>Store data locally (Room/SQLite) with no cloud sync or external network transmission.</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 style="margin-top: 44px;">3. Explicit Exclusions from Version 0.1</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Excluded Capability</th>
+                                <th scope="col">Reason for Exclusion in Cycle 01</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Messaging or chat</td>
+                                <td>Missy encourages direct real-world voice connection rather than becoming another chat platform.</td>
+                            </tr>
+                            <tr>
+                                <td>Social networking</td>
+                                <td>Avoids feeds, public profiles, and social comparison mechanics.</td>
+                            </tr>
+                            <tr>
+                                <td>Automatic call history analysis</td>
+                                <td>Keeps permissions minimal; Cycle 01 does not read call logs or claim to know when a call happened.</td>
+                            </tr>
+                            <tr>
+                                <td>Contact synchronization</td>
+                                <td>Manual entry ensures deliberate curation and avoids importing hundreds of irrelevant contacts.</td>
+                            </tr>
+                            <tr>
+                                <td>AI-based relationship analysis</td>
+                                <td>Unnecessary complexity for an independent Cycle 01 baseline.</td>
+                            </tr>
+                            <tr>
+                                <td>Cloud synchronization</td>
+                                <td>Keeps personal data strictly local to the device in the first release.</td>
+                            </tr>
+                            <tr>
+                                <td>Complex recommendation algorithms</td>
+                                <td>Cycle 01 intentionally begins with simple random selection.</td>
+                            </tr>
+                            <tr>
+                                <td>Automatic phone calls</td>
+                                <td>Violates user autonomy; dialing must always require an explicit user tap in the system dialer.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 style="margin-top: 44px;">4. Requirement Revisions Log</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Version</th>
+                                <th scope="col">Summary of Change</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>v0.1</code></td>
+                                <td>Initial placeholder schema derived from founder vision.</td>
+                                <td><span class="status-badge status-revised">Superseded</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>v0.2</code></td>
+                                <td>Populated proposed Missy 0.1 MVP specification (`FR-01`–`FR-09`, `NFR-01`–`NFR-07`, and explicit v0.1 exclusions).</td>
+                                <td><span class="status-badge status-proposed">Proposed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="page-pager">
+                    <a href="problem-understanding.html" class="pager-link">
+                        <span class="pager-dir">Stage 01</span>
+                        <span class="pager-title">Problem Understanding</span>
+                    </a>
+                    <a href="analysis.html" class="pager-link pager-link-next">
+                        <span class="pager-dir">Stage 03</span>
+                        <span class="pager-title">System Analysis</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">missy<span class="logo-dot">.</span></div>
+                    <p>
+                        An open software engineering journey and educational case study documenting
+                        the evolution of Missy by 🫪.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Sections</h2>
+                    <ul class="footer-links">
+                        <li><a href="../../mission.html">Mission</a></li>
+                        <li><a href="../../journey.html">Journey</a></li>
+                        <li><a href="../../development.html">Development</a></li>
+                        <li><a href="../../progress.html">Progress</a></li>
+                        <li><a href="../../participate.html">Participate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-heading">Cycles &amp; Source</h2>
+                    <ul class="footer-links">
+                        <li><a href="overview.html">Cycle 01 - Independent</a></li>
+                        <li><a href="../cycle-02/overview.html">Cycle 02 - External Discovery</a></li>
+                        <li><a href="../cycle-03/overview.html">Cycle 03 - Improvement</a></li>
+                        <li><a href="https://github.com/esti-tech" target="_blank" rel="noopener noreferrer">GitHub (@esti-tech)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>Missy - Documentation kept distinct from application source code.</span>
+<span>Created using Gemini 4 Hydrogen.</span>
+                                <span>Owner: 🫪</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../../assets/js/main.js"></script>
+</body>
+</html>
